@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+<defs><linearGradient id="g" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#a9c3b4"/><stop offset=".55" stop-color="#4f7a6a"/><stop offset="1" stop-color="#1f3a35"/></linearGradient>
+<radialGradient id="s" cx=".5" cy=".42" r=".5"><stop offset="0" stop-color="#e8f3ea" stop-opacity=".9"/><stop offset="1" stop-color="#e8f3ea" stop-opacity="0"/></radialGradient>
+<filter id="b"><feGaussianBlur stdDeviation="14"/></filter></defs>
+<rect width="900" height="1200" fill="url(#g)"/><circle cx="450" cy="500" r="420" fill="url(#s)"/>
+<g filter="url(#b)"><circle cx="115" cy="267" r="87" fill="#e8f3ea" opacity="0.24"/><circle cx="182" cy="463" r="34" fill="#e8f3ea" opacity="0.25"/><circle cx="781" cy="855" r="44" fill="#e8f3ea" opacity="0.14"/><circle cx="401" cy="333" r="34" fill="#e8f3ea" opacity="0.24"/><circle cx="206" cy="56" r="70" fill="#e8f3ea" opacity="0.14"/><circle cx="97" cy="860" r="58" fill="#e8f3ea" opacity="0.27"/><circle cx="845" cy="265" r="40" fill="#e8f3ea" opacity="0.32"/><circle cx="518" cy="1064" r="52" fill="#e8f3ea" opacity="0.25"/><circle cx="695" cy="919" r="34" fill="#e8f3ea" opacity="0.13"/><circle cx="789" cy="582" r="51" fill="#e8f3ea" opacity="0.10"/><circle cx="546" cy="571" r="33" fill="#e8f3ea" opacity="0.24"/><circle cx="171" cy="413" r="65" fill="#e8f3ea" opacity="0.10"/><circle cx="439" cy="999" r="65" fill="#e8f3ea" opacity="0.12"/><circle cx="816" cy="527" r="67" fill="#e8f3ea" opacity="0.32"/><circle cx="678" cy="358" r="47" fill="#e8f3ea" opacity="0.13"/><circle cx="785" cy="388" r="86" fill="#e8f3ea" opacity="0.19"/></g>
+<path d="M0 930 C 200 860 330 900 470 880 S 760 830 900 870 V1200 H0Z" fill="#1f3a35" opacity=".55"/>
+<path d="M0 1010 C 220 960 380 1000 560 975 S 800 950 900 965 V1200 H0Z" fill="#1f3a35" opacity=".8"/>
+</svg>
